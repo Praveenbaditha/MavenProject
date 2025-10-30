@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Medicines ordered]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-10-29T12:39:44 IST" name="Suite" finished-at="2025-10-29T12:39:44 IST" duration-ms="103">
+    <groups>
+    </groups>
+    <test started-at="2025-10-29T12:39:44 IST" name="Test" finished-at="2025-10-29T12:39:44 IST" duration-ms="103">
+      <class name="com.epharma.testscript.PharmacyModule">
+        <test-method signature="orderMedicine()[pri:0, instance:com.epharma.testscript.PharmacyModule@1ffaf86]" started-at="2025-10-29T12:39:44 IST" name="orderMedicine" finished-at="2025-10-29T12:39:44 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Medicines ordered]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- orderMedicine -->
+      </class> <!-- com.epharma.testscript.PharmacyModule -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
